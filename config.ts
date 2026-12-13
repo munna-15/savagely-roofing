@@ -105,7 +105,7 @@ export const site = {
     title: "Savagely Roofing Co. | Roofing & Storm Restoration in El Paso, TX",
     description:
       "Savagely Roofing Co. provides roof inspections, storm and hail damage reports, residential and commercial roof replacement, leak repairs and preventative roof maintenance in El Paso, Horizon City, Socorro, Canutillo and nearby areas.",
-    ogImage: "/images/hero.webp",
+    ogImage: "/images/hero-og.jpg",
   },
 
   /* ---------- Navigation ---------- */
